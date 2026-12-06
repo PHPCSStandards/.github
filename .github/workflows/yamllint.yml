@@ -16,7 +16,7 @@ jobs:
       contents: read # To clone the repo.
 
     name: 'Lint Yaml'
-    uses: ./.github/workflows/reusable-yamllint.yml
+    uses: $/.github/workflows/reusable-yamllint.yml
     with:
       strict: true
 
@@ -25,4 +25,4 @@ jobs:
       contents: read # To clone the repo.
 
     name: 'Run Pinact'
-    uses: ./.github/workflows/reusable-pinact.yml
+    uses: $/.github/workflows/reusable-pinact.yml
