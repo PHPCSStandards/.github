@@ -16,11 +16,11 @@ jobs:
       contents: read # To clone the repo.
 
     name: 'Lint Markdown'
-    uses: ./.github/workflows/reusable-markdownlint.yml
+    uses: $/.github/workflows/reusable-markdownlint.yml
 
   remark:
     permissions:
       contents: read # To clone the repo.
 
     name: 'QA Markdown'
-    uses: ./.github/workflows/reusable-remark.yml
+    uses: $/.github/workflows/reusable-remark.yml
